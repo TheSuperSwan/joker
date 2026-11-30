@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> What kind of music do mummy's like? Rap
+> Why do birds fly south for the winter? Because it's too far to walk.
 
 <!-- END -->
 
