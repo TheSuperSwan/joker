@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> âMy Dog has no nose.â âHow does he smell?â âAwfulâ
+> My first time using an elevator was an uplifting experience. The second time let me down.
 
 <!-- END -->
 
