@@ -4,7 +4,8 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Have you heard about corduroy pillows?  They're making headlines!
+> What do you get when you cross a bee and a sheep? A bah-humbug.
+
 
 <!-- END -->
 
