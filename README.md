@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> My boss told me to have a good day... so I went home.
+> I had a dream that I was a muffler last night. I woke up exhausted!
 
 <!-- END -->
 
