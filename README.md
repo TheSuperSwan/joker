@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> Why was ten scared of seven? Because seven ate nine.
+> If I could name myself after any Egyptian god, I'd be Set.
 
 <!-- END -->
 
