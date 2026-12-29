@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> If I could name myself after any Egyptian god, I'd be Set.
+> Someone asked me to name two structures that hold water. I said "Well dam"
 
 <!-- END -->
 
