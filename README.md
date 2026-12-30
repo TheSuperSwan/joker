@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> I saw a documentary on TV last night about how they put ships together.  It was rivetting.
+> A termite walks into a bar and asks âIs the bar tender here?â
 
 <!-- END -->
 
