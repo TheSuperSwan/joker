@@ -4,7 +4,7 @@ Tell me a joke.
 <!-- START -->
 
 **Dagens skämt:**
-> A termite walks into a bar and asks âIs the bar tender here?â
+> Have you heard of the band 1023MB? They haven't got a gig yet.
 
 <!-- END -->
 
